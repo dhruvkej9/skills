@@ -13,6 +13,7 @@ A collection of reusable skills. Each skill lives under `skills/<category>/<name
 | [`stock-analysis`](skills/research/stock-analysis/) | research | Analyze a stock and generate a PDF report (WeasyPrint + Screener.in data + web research). No yfinance. |
 | [`xtweet`](skills/social-media/xtweet/) | social-media | Read any X/Twitter post by ID/URL **free** via fxtwitter — no API key, no login, no OAuth. Full text, metrics, media. |
 | [`fast-big-file-download`](skills/media/fast-big-file-download/) | media | Download big media links to OCI for Jellyfin: pixeldrain HTTP/2 reset, presigned S3 probes, aria2c `-x16 -s16`, tmux, `hdimport`. |
+| [`hidden-camera-scan`](skills/security/hidden-camera-scan/) | security | Network-first hidden camera / rogue device check for a rental or hotel WiFi: nmap, MAC vendor, RTSP ports, traffic, floor plan. |
 
 ## Usage
 
