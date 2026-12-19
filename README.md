@@ -12,6 +12,7 @@ A collection of reusable skills. Each skill lives under `skills/<category>/<name
 | [`digital-notes-html`](skills/writing/digital-notes-html/) | writing | A review or report as one HTML page that reads like handwritten digital notes. JSON in, `render.py` out, `shoot.sh` screenshots it for a layout check. |
 | [`stock-analysis`](skills/research/stock-analysis/) | research | Analyze a stock and generate a PDF report (WeasyPrint + Screener.in data + web research). No yfinance. |
 | [`xtweet`](skills/social-media/xtweet/) | social-media | Read any X/Twitter post by ID/URL **free** via fxtwitter — no API key, no login, no OAuth. Full text, metrics, media. |
+| [`fast-big-file-download`](skills/media/fast-big-file-download/) | media | Download big media links to OCI for Jellyfin: pixeldrain HTTP/2 reset, presigned S3 probes, aria2c `-x16 -s16`, tmux, `hdimport`. |
 
 ## Usage
 
